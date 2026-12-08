@@ -1,0 +1,50 @@
+{
+  "project": "Lili Personalizados",
+  "assetsUpdated": [
+    {
+      "file": "lacos.webp",
+      "source": "a_close_up_softly_lit_still_life_flat_lay_style_p.png",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 357012,
+      "kb": 348.6
+    },
+    {
+      "file": "cadernos.webp",
+      "source": "a_close_up_softly_lit_cozy_still_life_scene_on_a.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 305724,
+      "kb": 298.6
+    },
+    {
+      "file": "etiquetas.webp",
+      "source": "a_close_up_softly_lit_pastel_themed_craft_label.png",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 241762,
+      "kb": 236.1
+    },
+    {
+      "file": "topo-bolo.webp",
+      "source": "a_warm_softly_lit_shallow_depth_of_field_pastel.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 224752,
+      "kb": 219.5
+    },
+    {
+      "file": "personalizados-3d.webp",
+      "source": "a_cozy_softly_lit_pastel_themed_tabletop_studio.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 215040,
+      "kb": 210.0
+    }
+  ],
+  "preserved": [
+    "hero-menina-caderno.webp",
+    "favicon.svg"
+  ],
+  "note": "Imagens geradas em alta resolução, convertidas para WebP otimizado; arquivos de origem permanecem fora do pacote."
+}

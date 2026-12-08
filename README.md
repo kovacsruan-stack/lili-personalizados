@@ -1,0 +1,35 @@
+# Lili Personalizados — projeto para Google Antigravity
+
+Este é um projeto estático editável em HTML, CSS e JavaScript, preparado para abrir em uma pasta local no Google Antigravity.
+
+## Abrir no Antigravity
+
+1. Extraia todo o ZIP para uma pasta fixa, por exemplo `D:\Projetos\Lili-Personalizados`.
+2. Abra o Google Antigravity.
+3. Escolha **Open Folder / Abrir pasta** e selecione a pasta extraída (a pasta que contém `index.html`, `styles.css`, `script.js` e `assets/`).
+4. Peça ao agente para analisar primeiro a estrutura e fazer alterações diretamente nos arquivos dessa pasta.
+
+## Visualizar localmente
+
+Pode abrir `index.html` no navegador. Para um teste mais fiel usando servidor local, abra o terminal nessa pasta e execute:
+
+```bash
+python -m http.server 8000
+```
+
+Depois acesse `http://localhost:8000`.
+
+## Estrutura
+
+- `index.html`: conteúdo, SEO e categorias de produtos.
+- `styles.css`: layout responsivo e identidade verde-sálvia/creme.
+- `script.js`: menu mobile e links diretos de WhatsApp com mensagem por produto.
+- `assets/`: logo/favicon e imagens WebP otimizadas.
+
+## WhatsApp — importante
+
+O link está configurado conforme o número informado: `5538999915409`. Confirme o número completo antes de divulgar, porque o número fornecido parece ter um dígito a menos do que um celular brasileiro padrão.
+
+## Publicação
+
+As alterações feitas localmente no Antigravity **não atualizam automaticamente** o site publicado. Depois de revisar as mudanças, faça um novo deploy/upload para a hospedagem escolhida.
