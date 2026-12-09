@@ -45,3 +45,8 @@ Reference index for the Lili Personalizados static website and digital catalog.
 ## Contributor and agent instructions
 
 Read the repository-specific [AGENTS.md](../AGENTS.md) before changing code, documentation, or infrastructure. It defines project scope, validation commands, security boundaries, generated-file policy, and safe structural-change criteria.
+
+
+## Root file catalog
+
+- [Root file catalog](ROOT_FILE_CATALOG.md) — purpose of repository root configuration, contribution, and security files.
