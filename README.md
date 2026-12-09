@@ -1,3 +1,5 @@
+> Languages / Idiomas: [Português (Brasil)](README.pt-BR.md) · [English](README.en.md)
+
 # Lili Personalizados — projeto para Google Antigravity
 
 Este é um projeto estático editável em HTML, CSS e JavaScript, preparado para abrir em uma pasta local no Google Antigravity.
@@ -26,9 +28,9 @@ Depois acesse `http://localhost:8000`.
 - `script.js`: menu mobile e links diretos de WhatsApp com mensagem por produto.
 - `assets/`: logo/favicon e imagens WebP otimizadas.
 
-## WhatsApp — importante
+## WhatsApp
 
-O link está configurado conforme o número informado: `5538999915409`. Confirme o número completo antes de divulgar, porque o número fornecido parece ter um dígito a menos do que um celular brasileiro padrão.
+O contato comercial deve ser configurado em ambiente ou conteúdo aprovado para divulgação. Não mantenha números pessoais ou dados de contato não autorizados neste README.
 
 ## Publicação
 
