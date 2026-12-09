@@ -41,3 +41,7 @@ Reference index for the Lili Personalizados static website and digital catalog.
 2. Preserve asset names and paths referenced by HTML/CSS.
 3. Optimize images and avoid unnecessary large files.
 4. Keep Vibecoding transparent; review, testing, and content approval remain human responsibilities.
+
+## Contributor and agent instructions
+
+Read the repository-specific [AGENTS.md](../AGENTS.md) before changing code, documentation, or infrastructure. It defines project scope, validation commands, security boundaries, generated-file policy, and safe structural-change criteria.
