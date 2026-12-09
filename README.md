@@ -35,3 +35,7 @@ O contato comercial deve ser configurado em ambiente ou conteúdo aprovado para 
 ## Publicação
 
 As alterações feitas localmente no Antigravity **não atualizam automaticamente** o site publicado. Depois de revisar as mudanças, faça um novo deploy/upload para a hospedagem escolhida.
+
+## Índice da documentação
+
+Consulte o [índice em português](docs/README.md) ou o [índice em inglês](docs/README.en.md) para navegar pela estrutura, fluxo no Antigravity, visualização local, privacidade e publicação.
