@@ -46,3 +46,8 @@
 
 Antes de alterar código, documentação ou infraestrutura, leia as [instruções do repositório](../AGENTS.md). Elas definem comandos de referência, limites de segurança, regras para arquivos gerados, critérios de validação e cuidados para mudanças estruturais.
 - [Mapa da estrutura do repositório](REPOSITORY_MAP.md) — diretórios, responsabilidades e cuidados de manutenção.
+
+
+## Arquivos da raiz
+
+- [Catálogo dos arquivos da raiz](ROOT_FILE_CATALOG.md) — finalidade dos arquivos de conteúdo, desenvolvimento e segurança.
