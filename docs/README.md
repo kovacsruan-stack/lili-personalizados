@@ -41,3 +41,7 @@
 2. Preserve nomes e caminhos dos assets referenciados no HTML/CSS.
 3. Otimize imagens e evite adicionar arquivos grandes desnecessários.
 4. Mantenha Vibecoding transparente; revisão, testes e aprovação de conteúdo permanecem sob responsabilidade humana.
+
+## Instruções para agentes e colaboradores
+
+Antes de alterar código, documentação ou infraestrutura, leia as [instruções do repositório](../AGENTS.md). Elas definem comandos de referência, limites de segurança, regras para arquivos gerados, critérios de validação e cuidados para mudanças estruturais.
